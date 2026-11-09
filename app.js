@@ -1,4 +1,4 @@
-function inject(item) {
+/* function inject(item) {
   const container = document.querySelector(".container");
   container.insertAdjacentHTML(
     "beforeend",
@@ -8,12 +8,18 @@ function inject(item) {
         <p>filler filler filler</p>
       </div> `,
   );
-}
+}  */
+const buttons=document.querySelectorAll("button")
+buttons.forEach((button) => 
+  button.addEventListener("click", function (event){
+    console.log(event.target.closest(".card").getAttribute("data-item"));
+})
+);
 
-btn.addEventListener("click", function () {
+/* btn.addEventListener("click", function () {
   x++;
   rgb();
-});
+}); */
 
 //make 1 html card, comment it out
 //select the container
